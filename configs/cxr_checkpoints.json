@@ -1,0 +1,14 @@
+{
+  "biomedclip": {
+    "repo": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "revision": "9f341de24bfb00180f1b847274256e9b65a3a32e",
+    "dtype": "float32",
+    "text_repo": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract",
+    "text_revision": "d673b8835373c6fa116d6d8006b33d48734e305d"
+  },
+  "medsiglip": {
+    "repo": "google/medsiglip-448",
+    "revision": "9cea28a1a1195f665105faa6e8544c112fd960a4",
+    "dtype": "float32"
+  }
+}

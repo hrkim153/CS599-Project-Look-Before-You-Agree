@@ -1,0 +1,174 @@
+{
+  "schema_version": 2,
+  "finding": "edema",
+  "classes": [
+    "Absent",
+    "Present"
+  ],
+  "sources": {
+    "RA_failure": {
+      "title": "Chest X-Ray: Heart failure",
+      "url": "https://radiologyassistant.nl/chest/chest-x-ray/heart-failure",
+      "section": "Interstitial edema; Redistribution; Pleural effusion",
+      "accessed": "2026-11-27"
+    },
+    "RM_edema": {
+      "title": "Cardiac contour and pulmonary oedema",
+      "url": "https://www.radiologymasterclass.co.uk/tutorials/chest/chest_pathology/chest_pathology_page8",
+      "section": "Interstitial oedema; Alveolar oedema; Upper zone vessels",
+      "accessed": "2026-11-27"
+    }
+  },
+  "bank_version": "candidate_v3_five_explicit",
+  "status": "assessment_only_not_for_feedback",
+  "pair_count": 5,
+  "created": "2026-11-27",
+  "pairs": [
+    {
+      "pair_id": "edema_v3_01",
+      "finding": "edema",
+      "feature_family": "septal",
+      "prompts": {
+        "Absent": "A chest X-ray without pulmonary edema, showing fine peripheral lung markings.",
+        "Present": "A chest X-ray with pulmonary edema, showing short septal lines at the lung periphery."
+      },
+      "source_ids": [
+        "RM_edema"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Lymphatic disease can mimic this sign; subtle lines may not survive downsampling. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "edema_v3_02",
+      "finding": "edema",
+      "feature_family": "central_airspace",
+      "prompts": {
+        "Absent": "A chest X-ray without pulmonary edema, showing aerated perihilar lung.",
+        "Present": "A chest X-ray with pulmonary edema, showing bilateral central fluffy airspace opacity."
+      },
+      "source_ids": [
+        "RM_edema"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Airspace distribution varies; infection and hemorrhage may mimic it. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "edema_v3_03",
+      "finding": "edema",
+      "feature_family": "bronchial_cuff",
+      "prompts": {
+        "Absent": "A chest X-ray without pulmonary edema, showing thin bronchial outlines.",
+        "Present": "A chest X-ray with pulmonary edema, showing thickened peribronchial rings."
+      },
+      "source_ids": [
+        "RA_failure"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Airway inflammation can also thicken bronchial walls. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "edema_v3_04",
+      "finding": "edema",
+      "feature_family": "vascular_haze",
+      "prompts": {
+        "Absent": "A chest X-ray without pulmonary edema, showing sharply delineated hilar vessels.",
+        "Present": "A chest X-ray with pulmonary edema, showing hazy perihilar vessel margins."
+      },
+      "source_ids": [
+        "RA_failure"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Exposure and motion can blur margins; this is an indirect interstitial cue. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "edema_v3_05",
+      "finding": "edema",
+      "feature_family": "interstitial_pattern",
+      "prompts": {
+        "Absent": "A chest X-ray without pulmonary edema, showing a delicate lung interstitial pattern.",
+        "Present": "A chest X-ray with pulmonary edema, showing coarsened interstitial markings with septal lines."
+      },
+      "source_ids": [
+        "RA_failure"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Fibrosis or lymphatic disease may mimic this combination. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    }
+  ],
+  "supersedes": {
+    "version": "candidate_v2",
+    "sha256": "03ab86960f1f8707d8a921fbe070b1400b62c6e884a85dc69a07e054caf669f1"
+  },
+  "notes": [
+    "Five authored class-explicit contrast pairs; sources support features, not clinical validity of the prompt pairs.",
+    "No test data used for revision. Explicit disease naming may inflate semantic acceptance; assess image discrimination separately.",
+    "All pairs permitted for validation-only assessment, including semantic rejections. Feedback remains disabled.",
+    "Maintain acquisition restrictions. Missing an individual sign does not establish disease absence.",
+    "Cardiac size descriptors overlap; chamber-specific signs are indirect and AP magnification remains a confound. No PA ratio threshold is used."
+  ]
+}

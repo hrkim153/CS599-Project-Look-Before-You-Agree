@@ -1,0 +1,168 @@
+{
+  "schema_version": 2,
+  "finding": "atelectasis",
+  "classes": [
+    "Absent",
+    "Present"
+  ],
+  "sources": {
+    "RA_lung": {
+      "title": "Chest X-Ray: Lung disease",
+      "url": "https://radiologyassistant.nl/chest/chest-x-ray/lung-disease",
+      "section": "Consolidation; Atelectasis",
+      "accessed": "2026-11-27"
+    }
+  },
+  "bank_version": "candidate_v3_five_explicit",
+  "status": "assessment_only_not_for_feedback",
+  "pair_count": 5,
+  "created": "2026-11-27",
+  "pairs": [
+    {
+      "pair_id": "atelectasis_v3_01",
+      "finding": "atelectasis",
+      "feature_family": "volume",
+      "prompts": {
+        "Absent": "A chest X-ray without atelectasis, showing preserved regional lung expansion.",
+        "Present": "A chest X-ray with atelectasis, showing regional lung shrinkage."
+      },
+      "source_ids": [
+        "RA_lung"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Fibrosis, surgery and shallow inspiration can mimic volume loss. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "atelectasis_v3_02",
+      "finding": "atelectasis",
+      "feature_family": "fissure",
+      "prompts": {
+        "Absent": "A chest X-ray without atelectasis, showing a fissure in its expected position.",
+        "Present": "A chest X-ray with atelectasis, showing a fissure pulled into an opaque region."
+      },
+      "source_ids": [
+        "RA_lung"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Fissures may be invisible on a frontal image; do not interpret nonvisibility as normality. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "atelectasis_v3_03",
+      "finding": "atelectasis",
+      "feature_family": "hilum",
+      "prompts": {
+        "Absent": "A chest X-ray without atelectasis, showing maintained hilar position.",
+        "Present": "A chest X-ray with atelectasis, showing hilar displacement toward a shrunken lobe."
+      },
+      "source_ids": [
+        "RA_lung"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Rotation and other volume-loss processes can displace the hilum. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "atelectasis_v3_04",
+      "finding": "atelectasis",
+      "feature_family": "linear",
+      "prompts": {
+        "Absent": "A chest X-ray without atelectasis, showing aerated basal lung.",
+        "Present": "A chest X-ray with atelectasis, showing a thin basal band of opacity."
+      },
+      "source_ids": [
+        "RA_lung"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Linear scars can look similar; many forms of collapse are not linear. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "atelectasis_v3_05",
+      "finding": "atelectasis",
+      "feature_family": "retrocardiac",
+      "prompts": {
+        "Absent": "A chest X-ray without atelectasis, showing aerated retrocardiac lung.",
+        "Present": "A chest X-ray with atelectasis, showing a triangular retrocardiac opacity with volume loss."
+      },
+      "source_ids": [
+        "RA_lung"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Location-specific cue, not exclusion of atelectasis elsewhere. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    }
+  ],
+  "supersedes": {
+    "version": "candidate_v2",
+    "sha256": "140dddc2103f40479edc598828b7d8ef6729c0abd80e802af0a415fa917040c2"
+  },
+  "notes": [
+    "Five authored class-explicit contrast pairs; sources support features, not clinical validity of the prompt pairs.",
+    "No test data used for revision. Explicit disease naming may inflate semantic acceptance; assess image discrimination separately.",
+    "All pairs permitted for validation-only assessment, including semantic rejections. Feedback remains disabled.",
+    "Maintain acquisition restrictions. Missing an individual sign does not establish disease absence.",
+    "Cardiac size descriptors overlap; chamber-specific signs are indirect and AP magnification remains a confound. No PA ratio threshold is used."
+  ]
+}

@@ -1,0 +1,1428 @@
+{
+  "description": "Reference identifiers reconstructed from the supplied original clinical inventory, cBioPortal export and original seed-2026 sampling code; not independently checked against the archived SCC run.",
+  "seed": 2026,
+  "split_seed": 2026,
+  "per_class": 50,
+  "source_pool_patients": 965,
+  "groups": {
+    "validation": [
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A2-A0EY",
+        "slide_ids": [
+          "TCGA-A2-A0EY-01Z-00-DX1.2F2428B3-0767-48E0-AC22-443C244CBD16"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A2-A0SY",
+        "slide_ids": [
+          "TCGA-A2-A0SY-01Z-00-DX1.279A5479-E183-4F79-AF40-50BF1834BA4A"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A2-A0YF",
+        "slide_ids": [
+          "TCGA-A2-A0YF-01Z-00-DX1.6166E995-0669-43D6-B9C7-FE39BCE529CF"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A2-A25D",
+        "slide_ids": [
+          "TCGA-A2-A25D-01Z-00-DX1.41DADDB8-3E3F-4F8F-8BE7-C43F8FBCFD2B"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A7-A26J",
+        "slide_ids": [
+          "TCGA-A7-A26J-01Z-00-DX1.86A92FBD-F346-4206-A1BE-0CBA1596135F"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A7-A2KD",
+        "slide_ids": [
+          "TCGA-A7-A2KD-01Z-00-DX1.BFF2DFC8-1D95-4DC2-98FC-5BD7D7C6CDF5"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A7-A3IZ",
+        "slide_ids": [
+          "TCGA-A7-A3IZ-01Z-00-DX1.7437130B-DF49-40C8-ABCD-FF9364B9B1B0"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A7-A4SA",
+        "slide_ids": [
+          "TCGA-A7-A4SA-01Z-00-DX1.B48FFD3E-9B45-4CEA-ACEE-5B08058CCF5F"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A7-A4SB",
+        "slide_ids": [
+          "TCGA-A7-A4SB-01Z-00-DX1.E8925605-5189-441E-A719-92CFC1118B0B"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A7-A4SD",
+        "slide_ids": [
+          "TCGA-A7-A4SD-01Z-00-DX1.677152B3-17B2-42DB-AEEC-C9509ACCE831"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A8-A06Y",
+        "slide_ids": [
+          "TCGA-A8-A06Y-01Z-00-DX1.3BC58446-524E-43F3-AAE6-FBC4AA543E66"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A8-A07E",
+        "slide_ids": [
+          "TCGA-A8-A07E-01Z-00-DX1.AC684481-979A-46F9-91D7-C56CE85992F2"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A8-A083",
+        "slide_ids": [
+          "TCGA-A8-A083-01Z-00-DX1.AD121BA9-B5FA-4A03-869B-8FE2C5014CE0"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A8-A08T",
+        "slide_ids": [
+          "TCGA-A8-A08T-01Z-00-DX1.ABA1ABF2-DDB1-4E31-89DC-0F7821311D11"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A8-A09C",
+        "slide_ids": [
+          "TCGA-A8-A09C-01Z-00-DX1.19E0C0E9-0ED6-4E3A-95FE-A5778F5DDBCD"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A8-A09T",
+        "slide_ids": [
+          "TCGA-A8-A09T-01Z-00-DX1.4183BBA4-AF11-4602-9EC2-35083C34A393"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A8-A09V",
+        "slide_ids": [
+          "TCGA-A8-A09V-01Z-00-DX1.2D6731CA-5712-4EB8-8602-E53301BF4238"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A8-A0A1",
+        "slide_ids": [
+          "TCGA-A8-A0A1-01Z-00-DX1.CA64E221-E2A8-42B5-B611-25B9FE5FB0B0"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A8-A0A7",
+        "slide_ids": [
+          "TCGA-A8-A0A7-01Z-00-DX1.A0FD4EEF-B536-47C1-BDA1-7AC71BA3E978"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AC-A2B8",
+        "slide_ids": [
+          "TCGA-AC-A2B8-01Z-00-DX1.14F3A9B2-1382-436A-B53C-92FC8495AD48"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AC-A2FK",
+        "slide_ids": [
+          "TCGA-AC-A2FK-01Z-00-DX1.033F3C27-9860-4EF3-9330-37DE5EC45724"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AC-A3BB",
+        "slide_ids": [
+          "TCGA-AC-A3BB-01Z-00-DX1.CE889249-2A5E-44DA-B04E-746BE82CD805"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AC-A3EH",
+        "slide_ids": [
+          "TCGA-AC-A3EH-01Z-00-DX1.30160436-4DE9-4F99-87E2-214E3CA47289"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AC-A3W7",
+        "slide_ids": [
+          "TCGA-AC-A3W7-01Z-00-DX1.189BB448-ECBA-4042-8A35-4B787271E8FE"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AC-A6IV",
+        "slide_ids": [
+          "TCGA-AC-A6IV-01Z-00-DX1.DA4F4B9F-9070-4B3A-996F-311E0A989FFB"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AC-A6IW",
+        "slide_ids": [
+          "TCGA-AC-A6IW-01Z-00-DX1.C4514189-E64F-4603-8970-230FA2BB77FC"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AC-A6IX",
+        "slide_ids": [
+          "TCGA-AC-A6IX-01Z-00-DX1.45B63C4F-9DC3-4CED-9DF9-0F86E647BEA3"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AC-A8OS",
+        "slide_ids": [
+          "TCGA-AC-A8OS-01Z-00-DX1.3FD44846-8BD2-4A7A-9A87-8D3D29C25F60"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AN-A0AK",
+        "slide_ids": [
+          "TCGA-AN-A0AK-01Z-00-DX1.4B410152-8588-4000-870A-B31B21161015"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AN-A0FS",
+        "slide_ids": [
+          "TCGA-AN-A0FS-01Z-00-DX1.104368C2-28DA-4E43-8B27-78336AD5ABC8"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AN-A0XS",
+        "slide_ids": [
+          "TCGA-AN-A0XS-01Z-00-DX1.B4D4B73E-2912-4B2E-B18A-FBC35F8160D3"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AO-A0J4",
+        "slide_ids": [
+          "TCGA-AO-A0J4-01Z-00-DX1.2EFC978E-8DF5-4254-9598-C0910B17C5C8"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AO-A0J9",
+        "slide_ids": [
+          "TCGA-AO-A0J9-01Z-00-DX1.E37C342B-9B6A-4BEE-B064-A82C3579CC66"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AO-A1KR",
+        "slide_ids": [
+          "TCGA-AO-A1KR-01Z-00-DX1.BFB2E69B-E23C-4542-9CBF-EDD040B985AC"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AQ-A7U7",
+        "slide_ids": [
+          "TCGA-AQ-A7U7-01Z-00-DX1.AB5629A1-399E-402B-AD3D-DAF9F97D8300"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AR-A0TU",
+        "slide_ids": [
+          "TCGA-AR-A0TU-01Z-00-DX1.2CBBDDAB-C1DD-4205-A555-431542F9C069"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AR-A1AK",
+        "slide_ids": [
+          "TCGA-AR-A1AK-01Z-00-DX1.0AFFA0B5-D1A6-43E9-892A-7CB16A79E5F9"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AR-A1AM",
+        "slide_ids": [
+          "TCGA-AR-A1AM-01Z-00-DX1.B3F006D9-9386-41E5-B0B1-B0832EE104A0"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AR-A1AQ",
+        "slide_ids": [
+          "TCGA-AR-A1AQ-01Z-00-DX1.09D5D7FC-0FA8-4176-94B2-995F44D8ED4C"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AR-A24N",
+        "slide_ids": [
+          "TCGA-AR-A24N-01Z-00-DX1.563E9160-9E09-4E3F-8CE9-FFED0AA52927"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AR-A24V",
+        "slide_ids": [
+          "TCGA-AR-A24V-01Z-00-DX1.E749C2FE-E26B-4306-80B4-8269EEB23270"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AR-A2LL",
+        "slide_ids": [
+          "TCGA-AR-A2LL-01Z-00-DX1.F0AF890C-2B34-4758-A929-58AAFF593EC5"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-B6-A0RN",
+        "slide_ids": [
+          "TCGA-B6-A0RN-01Z-00-DX1.0D02A3FB-D694-4A5B-80C1-CF1469E29BFD"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-BH-A0C0",
+        "slide_ids": [
+          "TCGA-BH-A0C0-01Z-00-DX1.2D32D35A-EB7E-4D0E-BE5F-E56F7B930463"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-BH-A0DP",
+        "slide_ids": [
+          "TCGA-BH-A0DP-01Z-00-DX1.5550557D-4E5B-4B57-8C1E-9290A7AA32A9"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-BH-A0DQ",
+        "slide_ids": [
+          "TCGA-BH-A0DQ-01Z-00-DX1.5A98747C-52D9-45AD-BC84-934A96F069EB"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-BH-A0DX",
+        "slide_ids": [
+          "TCGA-BH-A0DX-01Z-00-DX1.45C27E71-9A0A-400E-93A9-5CE7780F3C5E"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-BH-A0E7",
+        "slide_ids": [
+          "TCGA-BH-A0E7-01Z-00-DX1.7FEE54C4-3795-403C-85B9-FF932BE56788"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-BH-A0E9",
+        "slide_ids": [
+          "TCGA-BH-A0E9-01Z-00-DX1.5FC4A5E1-3984-4869-9FFB-C0C7F9EAF5FE"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-BH-A0HO",
+        "slide_ids": [
+          "TCGA-BH-A0HO-01Z-00-DX1.D3D66547-F5D4-40F5-B737-2FECEEB35ACB"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-BH-A18S",
+        "slide_ids": [
+          "TCGA-BH-A18S-01Z-00-DX1.B36FC684-0010-4ABB-9E25-303C8DF1C4E2"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-BH-A42U",
+        "slide_ids": [
+          "TCGA-BH-A42U-01Z-00-DX1.130D060A-3DD8-407E-B8B0-EBBF743491AE"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-C8-A12P",
+        "slide_ids": [
+          "TCGA-C8-A12P-01Z-00-DX1.670B5DE8-07B0-4E4C-93FA-FA3DFFCCE50D"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-C8-A133",
+        "slide_ids": [
+          "TCGA-C8-A133-01Z-00-DX1.AFEE2057-2793-49E4-A477-E0DE3F6C67F9"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-C8-A3M7",
+        "slide_ids": [
+          "TCGA-C8-A3M7-01Z-00-DX1.846C75F1-2E7E-44F7-B21F-C246141558FA"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-D8-A1JN",
+        "slide_ids": [
+          "TCGA-D8-A1JN-01Z-00-DX1.3B02989C-CEA0-4EDD-A6DC-21C3A957C640"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-D8-A1XQ",
+        "slide_ids": [
+          "TCGA-D8-A1XQ-01Z-00-DX1.1A17A5C7-F14B-4AD2-AD5F-D3400D86A366"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-D8-A27H",
+        "slide_ids": [
+          "TCGA-D8-A27H-01Z-00-DX1.BE9DFDD4-97C5-4327-B1DA-4B34A6F267C5"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-D8-A27M",
+        "slide_ids": [
+          "TCGA-D8-A27M-01Z-00-DX1.3020D223-2400-4A2D-8BFE-08A5B78FE13B"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-D8-A3Z5",
+        "slide_ids": [
+          "TCGA-D8-A3Z5-01Z-00-DX1.4DBF937F-623C-4212-8493-ECE3C8F555E3",
+          "TCGA-D8-A3Z5-01Z-00-DX2.6196B9FF-F09E-4D44-873D-E53BFB2BF4E1",
+          "TCGA-D8-A3Z5-01Z-00-DX3.BB83C7D4-F795-47E7-9A5C-7DBF0EB7FDAA"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-D8-A3Z6",
+        "slide_ids": [
+          "TCGA-D8-A3Z6-01Z-00-DX1.4076A770-5901-4325-85C3-AF7B192272F5",
+          "TCGA-D8-A3Z6-01Z-00-DX2.19C6AA07-5D58-46CD-91D0-90DD5CC84022",
+          "TCGA-D8-A3Z6-01Z-00-DX3.66566DB7-661D-4002-90C1-B15BF3425903"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-D8-A4Z1",
+        "slide_ids": [
+          "TCGA-D8-A4Z1-01Z-00-DX1.D39D38B5-FC9F-4298-8720-016407DC6591"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A107",
+        "slide_ids": [
+          "TCGA-E2-A107-01Z-00-DX1.3BFCCC24-7286-488D-A9E9-98E498AD0767"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A10E",
+        "slide_ids": [
+          "TCGA-E2-A10E-01Z-00-DX1.C45030A9-CC1A-4BA7-8F62-872619C5AD5E"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A10F",
+        "slide_ids": [
+          "TCGA-E2-A10F-01Z-00-DX1.18F9324C-A38F-478E-95DF-B8E172D0DD07"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A14S",
+        "slide_ids": [
+          "TCGA-E2-A14S-01Z-00-DX1.5C332E99-7296-473A-9917-7EFC38A8251D"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A14T",
+        "slide_ids": [
+          "TCGA-E2-A14T-01Z-00-DX1.61B4C988-6D75-447B-A5F4-9DE92CEACC9F"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A14Z",
+        "slide_ids": [
+          "TCGA-E2-A14Z-01Z-00-DX1.A1344A78-1842-4578-8CDE-921E50656891"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A156",
+        "slide_ids": [
+          "TCGA-E2-A156-01Z-00-DX1.CEF32B4D-A676-4230-992D-45A046E4043A"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A15A",
+        "slide_ids": [
+          "TCGA-E2-A15A-01Z-00-DX1.B9D22735-FE9F-46D9-84E6-0C71A1BF84D6"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A15L",
+        "slide_ids": [
+          "TCGA-E2-A15L-01Z-00-DX1.626032DC-D396-48E7-B888-DFEBCF7102FF"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A15T",
+        "slide_ids": [
+          "TCGA-E2-A15T-01Z-00-DX1.23913E37-53A8-4E11-9B64-CDD016F6D87A"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A1BC",
+        "slide_ids": [
+          "TCGA-E2-A1BC-01Z-00-DX1.FD19F2F8-497F-4D7D-97C6-271DC6B75173"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A1L8",
+        "slide_ids": [
+          "TCGA-E2-A1L8-01Z-00-DX1.842BF73D-2D64-4ABA-880D-DBE8F4C2AA19"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A1LB",
+        "slide_ids": [
+          "TCGA-E2-A1LB-01Z-00-DX1.B4AFDB08-BA09-4F6E-806E-4054B790AB8E"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A1LL",
+        "slide_ids": [
+          "TCGA-E2-A1LL-01Z-00-DX1.D1AA1613-902C-4579-9612-48A76042B0AE"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A2P5",
+        "slide_ids": [
+          "TCGA-E2-A2P5-01Z-00-DX1.375B5E5D-D8D0-425C-9163-6DF26E31BBE1"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E9-A1N4",
+        "slide_ids": [
+          "TCGA-E9-A1N4-01Z-00-DX1.71c8d4a5-ec99-4012-9fe2-ddb3349ad5bc"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E9-A1RE",
+        "slide_ids": [
+          "TCGA-E9-A1RE-01Z-00-DX1.fd100503-ba95-4af8-8e59-689b2cea145c"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E9-A3HO",
+        "slide_ids": [
+          "TCGA-E9-A3HO-01Z-00-DX1.8C897764-4CD4-40DE-9F8B-7F1BE5FF89C7"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E9-A3Q9",
+        "slide_ids": [
+          "TCGA-E9-A3Q9-01Z-00-DX1.2D0CA5D4-CCE5-4647-BFB3-D5359F53DA83"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-EW-A1OX",
+        "slide_ids": [
+          "TCGA-EW-A1OX-01Z-00-DX1.9B19CBEE-E592-4A4D-839F-CECDCA20F4B1"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-GI-A2C9",
+        "slide_ids": [
+          "TCGA-GI-A2C9-01Z-00-DX1.90181423-51ED-41FE-9B8F-973A67793D4F"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-GM-A2DC",
+        "slide_ids": [
+          "TCGA-GM-A2DC-01Z-00-DX1.39F956BB-52D0-4385-9923-4D7D36D78862"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-GM-A3XG",
+        "slide_ids": [
+          "TCGA-GM-A3XG-01Z-00-DX1.68FFB600-8573-451F-8100-D11DB091F457"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-HN-A2OB",
+        "slide_ids": [
+          "TCGA-HN-A2OB-01Z-00-DX1.14F1FBFB-4540-43CE-9D79-5BC628640424"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-LD-A66U",
+        "slide_ids": [
+          "TCGA-LD-A66U-01Z-00-DX1.AEC25C62-0519-47ED-A85B-2A964BA2BA87"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-LD-A74U",
+        "slide_ids": [
+          "TCGA-LD-A74U-01Z-00-DX1.F3C1EBBB-4AED-49A9-A8D2-B6145E162BE4"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-LD-A9QF",
+        "slide_ids": [
+          "TCGA-LD-A9QF-01Z-00-DX1.092108DF-1A60-459E-ACE6-5A71826A98D1"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-LL-A440",
+        "slide_ids": [
+          "TCGA-LL-A440-01Z-00-DX1.6E031FD6-236C-49FA-B920-4CB120C59037"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-LL-A5YP",
+        "slide_ids": [
+          "TCGA-LL-A5YP-01Z-00-DX1.ADA978DF-6625-4C4D-AE0C-F589B2BA4897"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-LL-A7SZ",
+        "slide_ids": [
+          "TCGA-LL-A7SZ-01Z-00-DX1.4DAF6421-6A1D-41C8-BFD6-859FE10CB8CC"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-LL-A9Q3",
+        "slide_ids": [
+          "TCGA-LL-A9Q3-01Z-00-DX1.94FA76F5-008A-401B-BFDC-817804BAE5F6"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-OL-A66J",
+        "slide_ids": [
+          "TCGA-OL-A66J-01Z-00-DX1.661F7F70-E4D4-4875-B8C4-556F7927F3BA"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-OL-A6VQ",
+        "slide_ids": [
+          "TCGA-OL-A6VQ-01Z-00-DX1.E3B81163-0239-47C3-B53F-064405B58685"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-PE-A5DD",
+        "slide_ids": [
+          "TCGA-PE-A5DD-01Z-00-DX1.E1EF11EC-B87B-49DE-A544-2E162F9AE789"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-PL-A8LY",
+        "slide_ids": [
+          "TCGA-PL-A8LY-01A-01-DX1.32047D5E-8A42-480A-B2B8-A56B47B949FD",
+          "TCGA-PL-A8LY-01A-02-DX2.6F9520F1-3210-4A96-81C2-A14424F650D1"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-WT-AB44",
+        "slide_ids": [
+          "TCGA-WT-AB44-01Z-00-DX1.B6ECEA7C-DA26-4B34-88CE-6834631DFA35"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-XX-A899",
+        "slide_ids": [
+          "TCGA-XX-A899-01Z-00-DX1.08FE27B7-73B8-4CE3-ACF4-0689C81C140B"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-XX-A89A",
+        "slide_ids": [
+          "TCGA-XX-A89A-01Z-00-DX1.671E2AD6-4D1A-4579-88C1-5B0B15818126"
+        ]
+      }
+    ],
+    "test": [
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-5T-A9QA",
+        "slide_ids": [
+          "TCGA-5T-A9QA-01Z-00-DX1.B4212117-E0A7-4EF2-B324-8396042ACEC1"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A1-A0SM",
+        "slide_ids": [
+          "TCGA-A1-A0SM-01Z-00-DX1.AD503DBD-4D93-4476-B467-F091254FDF78"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A2-A0CK",
+        "slide_ids": [
+          "TCGA-A2-A0CK-01Z-00-DX1.C3226BD1-11B0-4034-946A-BAB42958CE85"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A2-A0CO",
+        "slide_ids": [
+          "TCGA-A2-A0CO-01Z-00-DX1.B191DADE-7DEA-4575-AED7-1C52BE15B8D5"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A2-A0CZ",
+        "slide_ids": [
+          "TCGA-A2-A0CZ-01Z-00-DX1.A433A414-4F1B-4F99-8FD9-E64803F5E042"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A2-A0D4",
+        "slide_ids": [
+          "TCGA-A2-A0D4-01Z-00-DX1.35E43827-DABC-4685-A62A-333672923349"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A2-A0EN",
+        "slide_ids": [
+          "TCGA-A2-A0EN-01Z-00-DX1.F43A5D17-9267-4963-993A-93AC91BDC031"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A2-A0EX",
+        "slide_ids": [
+          "TCGA-A2-A0EX-01Z-00-DX1.F4C293E9-9BB2-48A1-8080-5F3082E219C5"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A2-A0SV",
+        "slide_ids": [
+          "TCGA-A2-A0SV-01Z-00-DX1.F5645E47-3540-4753-AF5D-F5709BD8DFC1"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A2-A0T2",
+        "slide_ids": [
+          "TCGA-A2-A0T2-01Z-00-DX1.29A5C4C8-6AE8-44EE-98C2-ACBCBFBE9D60"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A2-A0T5",
+        "slide_ids": [
+          "TCGA-A2-A0T5-01Z-00-DX1.128C288B-B357-439B-A8D4-8E7DEBF73E4E"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A2-A0T6",
+        "slide_ids": [
+          "TCGA-A2-A0T6-01Z-00-DX1.207A3883-5B41-40EB-95A1-D64C9610650B"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A2-A259",
+        "slide_ids": [
+          "TCGA-A2-A259-01Z-00-DX1.7289CD72-CB74-41D4-B4AC-4EA5FDFEC666"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A2-A25E",
+        "slide_ids": [
+          "TCGA-A2-A25E-01Z-00-DX1.46D1950B-0BAF-4A44-B58F-CD738E74CB27"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A2-A4RY",
+        "slide_ids": [
+          "TCGA-A2-A4RY-01Z-00-DX1.143E32FC-E10F-4590-9C72-32094B24EF8C"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A7-A0DC",
+        "slide_ids": [
+          "TCGA-A7-A0DC-01Z-00-DX1.C770781E-83E4-47DD-B658-25BBBBB32066",
+          "TCGA-A7-A0DC-01Z-00-DX2.795FD529-D7C2-407D-9E8A-5DCE1EF49029"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A7-A425",
+        "slide_ids": [
+          "TCGA-A7-A425-01Z-00-DX1.812A94B1-0403-4298-A6C5-F71AFD3A9995"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A7-A6VV",
+        "slide_ids": [
+          "TCGA-A7-A6VV-01Z-00-DX1.07AE0E16-A883-4C86-BC74-4E13081175F2",
+          "TCGA-A7-A6VV-01Z-00-DX2.4C2BF8C1-CC84-4A6E-BC0F-430BC8BE6B26"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A7-A6VX",
+        "slide_ids": [
+          "TCGA-A7-A6VX-01Z-00-DX1.F74DA243-C65A-4997-BCA0-F1C89675978C",
+          "TCGA-A7-A6VX-01Z-00-DX2.9EE94B59-6A2C-4507-AA4F-DC6402F2B74F"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A8-A06N",
+        "slide_ids": [
+          "TCGA-A8-A06N-01Z-00-DX1.E25E65F8-DFE0-47CF-9FAB-B82EE8E321F7"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A8-A06O",
+        "slide_ids": [
+          "TCGA-A8-A06O-01Z-00-DX1.FA4495B2-5B13-4448-ADCB-EF5316E0955B"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A8-A06Q",
+        "slide_ids": [
+          "TCGA-A8-A06Q-01Z-00-DX1.622AC6E4-DB1A-4C8D-8185-52D4FD1F30B4"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A8-A06T",
+        "slide_ids": [
+          "TCGA-A8-A06T-01Z-00-DX1.BA8B8FC3-6169-48C1-BE1F-37F140CB4D3B"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A8-A06U",
+        "slide_ids": [
+          "TCGA-A8-A06U-01Z-00-DX1.56070AB9-A73E-44B8-8051-D93E8F881BBE"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A8-A09R",
+        "slide_ids": [
+          "TCGA-A8-A09R-01Z-00-DX1.392580F3-0CE5-4EDB-91CF-814AAD0DB649"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A8-A09Z",
+        "slide_ids": [
+          "TCGA-A8-A09Z-01Z-00-DX1.D56497BE-5099-4537-9600-60F3213F7BF5"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A8-A0A2",
+        "slide_ids": [
+          "TCGA-A8-A0A2-01Z-00-DX1.47BCDF13-1065-466A-B7CB-F91F5EAD7D91"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-A8-A0A9",
+        "slide_ids": [
+          "TCGA-A8-A0A9-01Z-00-DX1.16524DDD-539D-4E47-9A8F-1B910D4FEC2D"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AC-A23G",
+        "slide_ids": [
+          "TCGA-AC-A23G-01Z-00-DX1.2F0326F7-6B77-4B3F-B4FA-59ADB785AA07"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AC-A2FE",
+        "slide_ids": [
+          "TCGA-AC-A2FE-01Z-00-DX1.C036AE58-3C0D-4DBF-B658-296D03FD6701"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AC-A2FF",
+        "slide_ids": [
+          "TCGA-AC-A2FF-01Z-00-DX1.012DAC86-E05C-44FA-81C2-FE4C754F409C"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AC-A2FO",
+        "slide_ids": [
+          "TCGA-AC-A2FO-01Z-00-DX1.46929316-D7ED-4D69-B068-409BFFBCEC4D"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AC-A3HN",
+        "slide_ids": [
+          "TCGA-AC-A3HN-01Z-00-DX1.1AA71B9B-1B61-41A9-91CF-B7649DEC189E"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AC-A3TN",
+        "slide_ids": [
+          "TCGA-AC-A3TN-01Z-00-DX1.F00E81C7-0CA2-49E8-A30F-DE423538E93C"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AC-A3W6",
+        "slide_ids": [
+          "TCGA-AC-A3W6-01Z-00-DX1.88CC534C-F032-4E5D-9CC4-4BB50AA46880"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AC-A62Y",
+        "slide_ids": [
+          "TCGA-AC-A62Y-01Z-00-DX1.5075F4DA-488C-40AD-BD73-6DE8953E1864"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AN-A0FZ",
+        "slide_ids": [
+          "TCGA-AN-A0FZ-01Z-00-DX1.9555AF11-3A0D-4FE3-AE91-09DA77B175CA"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AN-A0XN",
+        "slide_ids": [
+          "TCGA-AN-A0XN-01Z-00-DX1.A8EB9F62-236E-4C59-A206-DF0C7654AC30"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AO-A0J2",
+        "slide_ids": [
+          "TCGA-AO-A0J2-01Z-00-DX1.7C9FEC7B-6040-4C58-9563-D10C0D7AC72E"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AO-A0J8",
+        "slide_ids": [
+          "TCGA-AO-A0J8-01Z-00-DX1.9BDD4BDE-2A07-4E0C-B146-87365CA9DE3A"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AO-A0JE",
+        "slide_ids": [
+          "TCGA-AO-A0JE-01Z-00-DX1.82D33053-E305-47D8-9B02-B55511EBB06D"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AO-A12A",
+        "slide_ids": [
+          "TCGA-AO-A12A-01Z-00-DX1.4E9609A7-9AAD-40A8-8344-8369DF998006"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AO-A12F",
+        "slide_ids": [
+          "TCGA-AO-A12F-01Z-00-DX1.847C8E4F-3F37-4B1D-8E6E-ACD14391AD89"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AO-A1KO",
+        "slide_ids": [
+          "TCGA-AO-A1KO-01Z-00-DX1.EEB5E0A0-92B2-42CD-9F7A-00E9250B561F"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AO-A1KP",
+        "slide_ids": [
+          "TCGA-AO-A1KP-01Z-00-DX1.612442AB-24E2-489B-9838-7CEE82BCD605"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AR-A0TS",
+        "slide_ids": [
+          "TCGA-AR-A0TS-01Z-00-DX1.2DB81A2E-16C1-4EE0-8175-65FA46768277"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AR-A0TT",
+        "slide_ids": [
+          "TCGA-AR-A0TT-01Z-00-DX1.127C2A4F-62AC-4E83-99DB-13519BD2949D"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AR-A1AL",
+        "slide_ids": [
+          "TCGA-AR-A1AL-01Z-00-DX1.0970370F-6D4B-449A-AF33-76355DD99F91"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AR-A2LM",
+        "slide_ids": [
+          "TCGA-AR-A2LM-01Z-00-DX1.CB64A062-2E35-41F9-97C7-07BB60754799"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AR-A2LO",
+        "slide_ids": [
+          "TCGA-AR-A2LO-01Z-00-DX1.A8C81E1E-B224-4CF4-83D4-FFB2F51A7002"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AR-A2LQ",
+        "slide_ids": [
+          "TCGA-AR-A2LQ-01Z-00-DX1.2F579E62-69A8-40F4-A516-542C7C808628"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AR-A5QM",
+        "slide_ids": [
+          "TCGA-AR-A5QM-01Z-00-DX1.A9017CED-FF57-4090-95B9-94DC91854347"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-AR-A5QP",
+        "slide_ids": [
+          "TCGA-AR-A5QP-01Z-00-DX1.256FDB13-1F81-42DA-AF6E-8A94835550C1"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-B6-A0IE",
+        "slide_ids": [
+          "TCGA-B6-A0IE-01Z-00-DX1.E6C4E5C0-338C-481D-B691-0385E8D090B1"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-B6-A0RL",
+        "slide_ids": [
+          "TCGA-B6-A0RL-01Z-00-DX1.B5B6709B-5F38-4561-A0E7-C78F97B33F22"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-B6-A0RO",
+        "slide_ids": [
+          "TCGA-B6-A0RO-01Z-00-DX1.3ADBFF05-92CE-41B5-BD49-CB3CE5B74CC9"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-B6-A0WX",
+        "slide_ids": [
+          "TCGA-B6-A0WX-01Z-00-DX1.1C4F7BCC-8423-4941-9490-0F35038E1878"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-B6-A2IU",
+        "slide_ids": [
+          "TCGA-B6-A2IU-01Z-00-DX1.3C7DF701-4ED9-4989-AA63-A6B7B105F6EE"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-BH-A0AV",
+        "slide_ids": [
+          "TCGA-BH-A0AV-01Z-00-DX1.5A686DA4-A29D-4BA7-9BCA-B707F8755E83"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-BH-A0BV",
+        "slide_ids": [
+          "TCGA-BH-A0BV-01Z-00-DX1.3C9CD4F7-A001-430D-AA8D-80CAD61C344E"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-BH-A0DG",
+        "slide_ids": [
+          "TCGA-BH-A0DG-01Z-00-DX1.D3C4F57F-608F-46AA-A978-B558117C9DFB"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-BH-A1F0",
+        "slide_ids": [
+          "TCGA-BH-A1F0-01Z-00-DX1.E1557A67-230A-4337-AEC8-158258A917FF"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-BH-A1FH",
+        "slide_ids": [
+          "TCGA-BH-A1FH-01Z-00-DX1.F90A691F-B6DB-4C4A-9975-9A2CB01F29E2"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-BH-A1FN",
+        "slide_ids": [
+          "TCGA-BH-A1FN-01Z-00-DX1.CEE3C59B-6CF0-4D41-8334-6067BB5A8BF7"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-BH-A28O",
+        "slide_ids": [
+          "TCGA-BH-A28O-01Z-00-DX1.B37603E3-BC80-4DDA-B44D-B5F794E3398E"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-C8-A12Q",
+        "slide_ids": [
+          "TCGA-C8-A12Q-01Z-00-DX1.CE74E5B7-FD30-4CBE-8716-ECCF2213AAC3"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-C8-A1HJ",
+        "slide_ids": [
+          "TCGA-C8-A1HJ-01Z-00-DX1.745159F1-85E7-4CC0-B088-E1CA91916FB8"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-D8-A1XO",
+        "slide_ids": [
+          "TCGA-D8-A1XO-01Z-00-DX1.A9EF6AFF-62B0-4E2D-ABC7-DC06FF473890"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-D8-A27G",
+        "slide_ids": [
+          "TCGA-D8-A27G-01Z-00-DX1.04FCF306-67AA-4F56-AE90-44A4F5DD56D4"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-D8-A27I",
+        "slide_ids": [
+          "TCGA-D8-A27I-01Z-00-DX1.ACAE0048-7AF0-41C9-992B-6ACDABF80B1C"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-D8-A27V",
+        "slide_ids": [
+          "TCGA-D8-A27V-01Z-00-DX1.F937C53B-0B55-4271-843E-2C28F72CF28E",
+          "TCGA-D8-A27V-01Z-00-DX2.81E4FFDF-7123-4AC3-BE24-A82564A6C34C"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A14U",
+        "slide_ids": [
+          "TCGA-E2-A14U-01Z-00-DX1.F788A244-6C96-4CDC-AD9A-157DE951A723"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A15C",
+        "slide_ids": [
+          "TCGA-E2-A15C-01Z-00-DX1.26E13415-1D37-43C7-9EBB-4411BE7FCE10"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A1B5",
+        "slide_ids": [
+          "TCGA-E2-A1B5-01Z-00-DX1.AB19FF3D-5C42-4D49-ABEA-D2315709B6EA"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A1IJ",
+        "slide_ids": [
+          "TCGA-E2-A1IJ-01Z-00-DX1.00093877-7B01-42D3-857C-987BC1F604A3"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E2-A1IL",
+        "slide_ids": [
+          "TCGA-E2-A1IL-01Z-00-DX1.46B6AA99-C7CE-4573-B15D-2C56A708B082"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E9-A1R0",
+        "slide_ids": [
+          "TCGA-E9-A1R0-01Z-00-DX1.187C58EA-132E-4B3C-BAD0-7F59101D5C4D"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E9-A22D",
+        "slide_ids": [
+          "TCGA-E9-A22D-01Z-00-DX1.b2867437-0add-4b7d-8002-fb09ed961942"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E9-A22G",
+        "slide_ids": [
+          "TCGA-E9-A22G-01Z-00-DX1.2b47e321-7910-40ec-ad1c-c4e08ed26334"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E9-A295",
+        "slide_ids": [
+          "TCGA-E9-A295-01Z-00-DX1.ED6CC024-56E7-45A9-B41F-F84550A899F7"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E9-A54Y",
+        "slide_ids": [
+          "TCGA-E9-A54Y-01Z-00-DX1.5FD70369-6514-4E5E-8BEF-65DAC5671E1A"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-E9-A6HE",
+        "slide_ids": [
+          "TCGA-E9-A6HE-01Z-00-DX1.97514DBA-9BC0-4554-9A43-99C48C6B953A"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-EW-A1IX",
+        "slide_ids": [
+          "TCGA-EW-A1IX-01Z-00-DX1.72AE0E0F-B213-454F-8275-76A7C43FAB86"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-EW-A1J2",
+        "slide_ids": [
+          "TCGA-EW-A1J2-01Z-00-DX1.F1D8E593-2DF4-44C3-873D-FD3C910011E4"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-EW-A1J6",
+        "slide_ids": [
+          "TCGA-EW-A1J6-01Z-00-DX1.F668E978-13B6-4284-9522-37C65C57A21A"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-EW-A1P0",
+        "slide_ids": [
+          "TCGA-EW-A1P0-01Z-00-DX1.6C75EEBD-CE05-4DE2-8C43-8B6435F1379F"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-EW-A1PH",
+        "slide_ids": [
+          "TCGA-EW-A1PH-01Z-00-DX1.77e0f907-fe59-4dc2-b582-6f10330a9c01"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-EW-A3E8",
+        "slide_ids": [
+          "TCGA-EW-A3E8-01Z-00-DX1.E185B2E4-3E16-4C66-90D7-FDB9A14BA00D"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-EW-A3U0",
+        "slide_ids": [
+          "TCGA-EW-A3U0-01Z-00-DX1.526F60F9-D1EB-4613-B428-18A1FC0BAAE2"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-EW-A6SC",
+        "slide_ids": [
+          "TCGA-EW-A6SC-01Z-00-DX1.C2D50E7C-3AD0-4038-9A1C-CAE54A3FBE2F"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-GM-A3NW",
+        "slide_ids": [
+          "TCGA-GM-A3NW-01Z-00-DX1.3B0324F0-4007-4390-AF26-3789A50684E5"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-GM-A3XN",
+        "slide_ids": [
+          "TCGA-GM-A3XN-01Z-00-DX1.49F5C8AC-0328-4BC2-9FE2-E7150B7A42E2"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-GM-A4E0",
+        "slide_ids": [
+          "TCGA-GM-A4E0-01Z-00-DX1.55A5D765-AA35-4052-9185-6872B580F0F6"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-LL-A5YL",
+        "slide_ids": [
+          "TCGA-LL-A5YL-01Z-00-DX1.164C74AB-87D5-46CC-9D96-33FE1F88DC80"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-LL-A6FQ",
+        "slide_ids": [
+          "TCGA-LL-A6FQ-01Z-00-DX1.D4FEEC16-FC67-4C4A-A4B1-F8BA34ECBCBD"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-LL-A740",
+        "slide_ids": [
+          "TCGA-LL-A740-01Z-00-DX1.757D94A5-EF0F-4A0E-99A9-8809B66438DA"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-OK-A5Q2",
+        "slide_ids": [
+          "TCGA-OK-A5Q2-01Z-00-DX1.0D169898-37C6-44CA-AC87-27887123AA6F",
+          "TCGA-OK-A5Q2-01Z-00-DX2.C828A160-87DF-4625-A8C5-2057F61D54F4",
+          "TCGA-OK-A5Q2-01Z-00-DX3.5F9215C3-E407-46F8-968E-503D7D14605C",
+          "TCGA-OK-A5Q2-01Z-00-DX4.83B45D6C-E350-4436-812F-4155D9F7D331"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-PE-A5DC",
+        "slide_ids": [
+          "TCGA-PE-A5DC-01Z-00-DX1.8E6953AD-C14A-43F5-B062-E31AB13C7BDF"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-PL-A8LZ",
+        "slide_ids": [
+          "TCGA-PL-A8LZ-01A-01-DX1.B9F233EE-06DD-4C14-A392-D2937C7C0868",
+          "TCGA-PL-A8LZ-01A-02-DX2.E2697718-12E1-4D7C-9ED8-0A71C6D855B8",
+          "TCGA-PL-A8LZ-01A-03-DX3.E5D16DBF-CABD-4C96-A794-5F27BC305055"
+        ]
+      },
+      {
+        "dataset_id": "tcga_brca",
+        "patient_id": "TCGA-S3-AA15",
+        "slide_ids": [
+          "TCGA-S3-AA15-01Z-00-DX1.A2456A4A-E6E8-4429-8F09-B997AA497BB0",
+          "TCGA-S3-AA15-01Z-00-DX2.915A4F90-25CB-4535-99C7-D0D0CFC90412"
+        ]
+      }
+    ]
+  }
+}

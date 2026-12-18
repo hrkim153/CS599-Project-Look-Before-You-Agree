@@ -1,0 +1,13 @@
+# Install in a separate environment; do not alter the running MedGemma environment.
+torch>=2.6
+torchvision>=0.21
+transformers==4.57.6
+open_clip_torch==2.32.0
+timm==1.0.15
+huggingface-hub>=0.34,<1
+Pillow>=10
+sentencepiece>=0.2
+# Required by MedSigLIP's SiglipTokenizer, alongside sentencepiece.
+protobuf
+# Explicit CPU scoring/reporting dependencies.
+numpy>=1.24,<3

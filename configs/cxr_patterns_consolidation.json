@@ -1,0 +1,174 @@
+{
+  "schema_version": 2,
+  "finding": "consolidation",
+  "classes": [
+    "Absent",
+    "Present"
+  ],
+  "sources": {
+    "RA_lung": {
+      "title": "Chest X-Ray: Lung disease",
+      "url": "https://radiologyassistant.nl/chest/chest-x-ray/lung-disease",
+      "section": "Consolidation; Atelectasis",
+      "accessed": "2026-11-27"
+    },
+    "RM_lung": {
+      "title": "Lung abnormalities",
+      "url": "https://www.radiologymasterclass.co.uk/tutorials/chest/chest_pathology/chest_pathology_page3",
+      "section": "Consolidation; Air bronchogram",
+      "accessed": "2026-11-27"
+    }
+  },
+  "bank_version": "candidate_v3_five_explicit",
+  "status": "assessment_only_not_for_feedback",
+  "pair_count": 5,
+  "created": "2026-11-27",
+  "pairs": [
+    {
+      "pair_id": "consolidation_v3_01",
+      "finding": "consolidation",
+      "feature_family": "airspace",
+      "prompts": {
+        "Absent": "A chest X-ray without consolidation, showing aerated lung parenchyma.",
+        "Present": "A chest X-ray with consolidation, showing confluent airspace opacity."
+      },
+      "source_ids": [
+        "RM_lung"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Several causes of airspace filling overlap; this is not a pneumonia diagnosis. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "consolidation_v3_02",
+      "finding": "consolidation",
+      "feature_family": "bronchogram",
+      "prompts": {
+        "Absent": "A chest X-ray without consolidation, showing fine markings against aerated lung.",
+        "Present": "A chest X-ray with consolidation, showing branching dark bronchi within an opaque lung region."
+      },
+      "source_ids": [
+        "RM_lung"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Air bronchograms may be absent in consolidation or present in collapse. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "consolidation_v3_03",
+      "finding": "consolidation",
+      "feature_family": "silhouette",
+      "prompts": {
+        "Absent": "A chest X-ray without consolidation, showing a crisp heart-lung boundary.",
+        "Present": "A chest X-ray with consolidation, showing an adjacent airspace opacity erasing a cardiac border."
+      },
+      "source_ids": [
+        "RA_lung"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "A regional silhouette cue; collapse may cause the same appearance. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "consolidation_v3_04",
+      "finding": "consolidation",
+      "feature_family": "lobar",
+      "prompts": {
+        "Absent": "A chest X-ray without consolidation, showing an aerated lobe.",
+        "Present": "A chest X-ray with consolidation, showing lobar airspace opacity reaching a fissure."
+      },
+      "source_ids": [
+        "RA_lung"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Location and fissure visibility limit applicability; other lobes may contain disease. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "consolidation_v3_05",
+      "finding": "consolidation",
+      "feature_family": "multifocal",
+      "prompts": {
+        "Absent": "A chest X-ray without consolidation, showing clear aerated intervals across the lungs.",
+        "Present": "A chest X-ray with consolidation, showing multiple separate ill-defined airspace opacities."
+      },
+      "source_ids": [
+        "RA_lung"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Multifocal airspace disease has many causes; not all consolidation is multifocal. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    }
+  ],
+  "supersedes": {
+    "version": "candidate_v2",
+    "sha256": "fc2e707470d283c33c8ed47fedc3ffccf531397d9d6f0b25e933bc43ef69bb6d"
+  },
+  "notes": [
+    "Five authored class-explicit contrast pairs; sources support features, not clinical validity of the prompt pairs.",
+    "No test data used for revision. Explicit disease naming may inflate semantic acceptance; assess image discrimination separately.",
+    "All pairs permitted for validation-only assessment, including semantic rejections. Feedback remains disabled.",
+    "Maintain acquisition restrictions. Missing an individual sign does not establish disease absence.",
+    "Cardiac size descriptors overlap; chamber-specific signs are indirect and AP magnification remains a confound. No PA ratio threshold is used."
+  ]
+}

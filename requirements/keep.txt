@@ -1,0 +1,3 @@
+-r plip.txt
+# KEEP uses a custom HF architecture and timm ViT.
+timm==1.0.15

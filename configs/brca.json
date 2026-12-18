@@ -1,0 +1,46 @@
+{
+  "enabled_models": [
+    "plip",
+    "conch",
+    "keep"
+  ],
+  "seed": 2026,
+  "device": "cuda:0",
+  "dtype": "float16",
+  "batch_size": 16,
+  "thumbnail_size": 2048,
+  "min_tissue": 0.5,
+  "unknown_values": [],
+  "label_aliases": {},
+  "objective_overrides": {},
+  "models": {
+    "conch": {
+      "checkpoint": "hf_hub:MahmoodLab/conch",
+      "patch_size": 448
+    },
+    "plip": {
+      "checkpoint": "vinid/plip",
+      "patch_size": 224
+    },
+    "keep": {
+      "checkpoint": "Astaxanthin/KEEP",
+      "patch_size": 224
+    }
+  },
+  "clip_top_k": 10,
+  "clip_aggregation": "top_k_mean",
+  "subset_per_class": 50,
+  "clip_class_names": {
+    "IDC": [
+      "invasive ductal carcinoma",
+      "invasive ductal carcinoma of the breast",
+      "breast invasive ductal carcinoma"
+    ],
+    "ILC": [
+      "invasive lobular carcinoma",
+      "invasive lobular carcinoma of the breast",
+      "breast invasive lobular carcinoma"
+    ]
+  },
+  "clip_text_aggregation": "normalized_mean_v1"
+}

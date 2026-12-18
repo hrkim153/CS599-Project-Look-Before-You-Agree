@@ -1,0 +1,175 @@
+{
+  "schema_version": 2,
+  "finding": "pleural_effusion",
+  "classes": [
+    "Absent",
+    "Present"
+  ],
+  "sources": {
+    "RA_failure": {
+      "title": "Chest X-Ray: Heart failure",
+      "url": "https://radiologyassistant.nl/chest/chest-x-ray/heart-failure",
+      "section": "Interstitial edema; Redistribution; Pleural effusion",
+      "accessed": "2026-11-27"
+    },
+    "RM_pleura": {
+      "title": "Pleural disease",
+      "url": "https://www.radiologymasterclass.co.uk/tutorials/chest/chest_pathology/chest_pathology_page4",
+      "section": "Pleural effusions",
+      "accessed": "2026-11-27"
+    }
+  },
+  "bank_version": "candidate_v3_five_explicit",
+  "status": "assessment_only_not_for_feedback",
+  "pair_count": 5,
+  "created": "2026-11-27",
+  "pairs": [
+    {
+      "pair_id": "pleural_effusion_v3_01",
+      "finding": "pleural_effusion",
+      "feature_family": "angle",
+      "prompts": {
+        "Absent": "A chest X-ray without pleural effusion, showing an acute lateral costophrenic recess.",
+        "Present": "A chest X-ray with pleural effusion, showing a rounded lateral costophrenic recess."
+      },
+      "source_ids": [
+        "RM_pleura"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "erect",
+        "unknown_position_allowed": false,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Pleural scarring may blunt the angle; small effusions may not. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "pleural_effusion_v3_02",
+      "finding": "pleural_effusion",
+      "feature_family": "meniscus",
+      "prompts": {
+        "Absent": "A chest X-ray without pleural effusion, showing aerated lung down to the lateral base.",
+        "Present": "A chest X-ray with pleural effusion, showing basal opacity with an upward-curving lateral edge."
+      },
+      "source_ids": [
+        "RM_pleura"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "erect",
+        "unknown_position_allowed": false,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Classic layering is posture-dependent; loculated fluid may look different. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "pleural_effusion_v3_03",
+      "finding": "pleural_effusion",
+      "feature_family": "diaphragm",
+      "prompts": {
+        "Absent": "A chest X-ray without pleural effusion, showing a sharp diaphragmatic outline.",
+        "Present": "A chest X-ray with pleural effusion, showing a uniform basal opacity covering the diaphragm."
+      },
+      "source_ids": [
+        "RM_pleura"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Collapse or consolidation can obscure this boundary too. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "pleural_effusion_v3_04",
+      "finding": "pleural_effusion",
+      "feature_family": "basal_density",
+      "prompts": {
+        "Absent": "A chest X-ray without pleural effusion, showing aerated basal recesses.",
+        "Present": "A chest X-ray with pleural effusion, showing homogeneous opacity occupying a basal recess."
+      },
+      "source_ids": [
+        "RM_pleura"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "erect",
+        "unknown_position_allowed": false,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Location-specific and nonspecific; does not exclude fluid at other sites. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "pleural_effusion_v3_05",
+      "finding": "pleural_effusion",
+      "feature_family": "bilateral_bases",
+      "prompts": {
+        "Absent": "A chest X-ray without pleural effusion, showing aerated basal recesses on both sides.",
+        "Present": "A chest X-ray with pleural effusion, showing bilateral basal opacities with curved upper edges."
+      },
+      "source_ids": [
+        "RM_pleura"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "erect",
+        "unknown_position_allowed": false,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Bilateral distribution variant of the meniscus cue, not an independent sign. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "related_feature_family": "meniscus",
+      "assessment_allowed": true
+    }
+  ],
+  "supersedes": {
+    "version": "candidate_v2",
+    "sha256": "f2d7557c05c5d362e49ba66128904ff9bbd1dfeef2c0053609fe5434e1bf4649"
+  },
+  "notes": [
+    "Five authored class-explicit contrast pairs; sources support features, not clinical validity of the prompt pairs.",
+    "No test data used for revision. Explicit disease naming may inflate semantic acceptance; assess image discrimination separately.",
+    "All pairs permitted for validation-only assessment, including semantic rejections. Feedback remains disabled.",
+    "Maintain acquisition restrictions. Missing an individual sign does not establish disease absence.",
+    "Cardiac size descriptors overlap; chamber-specific signs are indirect and AP magnification remains a confound. No PA ratio threshold is used."
+  ]
+}

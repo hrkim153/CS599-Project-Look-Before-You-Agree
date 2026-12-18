@@ -1,0 +1,226 @@
+[
+  {
+    "pair_id": "P01",
+    "feature": "Cellular cohesion",
+    "IDC": "high tumor cell cohesion",
+    "ILC": "low tumor cell cohesion",
+    "evidence_tier": "core"
+  },
+  {
+    "pair_id": "P02",
+    "feature": "Cellular attachment",
+    "IDC": "closely attached malignant epithelial cells",
+    "ILC": "discohesive malignant epithelial cells",
+    "evidence_tier": "core"
+  },
+  {
+    "pair_id": "P03",
+    "feature": "Individual cell invasion",
+    "IDC": "invasion by groups of tumor cells",
+    "ILC": "invasion by individual tumor cells",
+    "evidence_tier": "core"
+  },
+  {
+    "pair_id": "P04",
+    "feature": "Single-file architecture",
+    "IDC": "multicellular rows of invading tumor cells",
+    "ILC": "single-file rows of invading tumor cells",
+    "evidence_tier": "core"
+  },
+  {
+    "pair_id": "P05",
+    "feature": "Cell cord width",
+    "IDC": "broad multicellular tumor cords",
+    "ILC": "thin one-cell-wide tumor cords",
+    "evidence_tier": "core"
+  },
+  {
+    "pair_id": "P06",
+    "feature": "Tumor nests",
+    "IDC": "cohesive nests of malignant epithelial cells",
+    "ILC": "scattered individual malignant epithelial cells",
+    "evidence_tier": "core"
+  },
+  {
+    "pair_id": "P07",
+    "feature": "Cluster architecture",
+    "IDC": "compact epithelial cell clusters",
+    "ILC": "loosely arranged infiltrating tumor cells",
+    "evidence_tier": "core"
+  },
+  {
+    "pair_id": "P08",
+    "feature": "Tumor islands",
+    "IDC": "well-defined cohesive tumor islands",
+    "ILC": "dispersed tumor cells without compact islands",
+    "evidence_tier": "core"
+  },
+  {
+    "pair_id": "P09",
+    "feature": "Tubule formation",
+    "IDC": "frequent malignant glandular tubules",
+    "ILC": "infrequent malignant glandular tubules",
+    "evidence_tier": "core"
+  },
+  {
+    "pair_id": "P10",
+    "feature": "Glandular differentiation",
+    "IDC": "prominent glandular differentiation in invasive tumor",
+    "ILC": "minimal glandular differentiation in invasive tumor",
+    "evidence_tier": "core"
+  },
+  {
+    "pair_id": "P11",
+    "feature": "Extracellular lumina",
+    "IDC": "tumor cells arranged around extracellular glandular lumina",
+    "ILC": "tumor cells arranged in non-luminal infiltrating strands",
+    "evidence_tier": "core"
+  },
+  {
+    "pair_id": "P12",
+    "feature": "Epithelial organization",
+    "IDC": "organized multicellular gland-like structures",
+    "ILC": "dispersed non-glandular tumor cell arrangements",
+    "evidence_tier": "core"
+  },
+  {
+    "pair_id": "P13",
+    "feature": "Targetoid growth",
+    "IDC": "irregular non-concentric tumor cell aggregates around ducts",
+    "ILC": "concentric rings of tumor cells around ducts",
+    "evidence_tier": "core"
+  },
+  {
+    "pair_id": "P14",
+    "feature": "Periductal infiltration",
+    "IDC": "cohesive clusters infiltrating near native ducts",
+    "ILC": "single tumor cells encircling native ducts",
+    "evidence_tier": "core"
+  },
+  {
+    "pair_id": "P15",
+    "feature": "Lobular stromal infiltration",
+    "IDC": "clustered tumor cells infiltrating breast stroma",
+    "ILC": "single tumor cells infiltrating breast stroma",
+    "evidence_tier": "core"
+  },
+  {
+    "pair_id": "P16",
+    "feature": "Linear stromal infiltration",
+    "IDC": "multicellular nests within fibrous stroma",
+    "ILC": "linear single-cell strands within fibrous stroma",
+    "evidence_tier": "core"
+  },
+  {
+    "pair_id": "P17",
+    "feature": "Fat infiltration",
+    "IDC": "cohesive tumor cell groups invading adipose tissue",
+    "ILC": "individual tumor cells threading through adipose tissue",
+    "evidence_tier": "core"
+  },
+  {
+    "pair_id": "P18",
+    "feature": "Intercellular separation",
+    "IDC": "minimal separation between neighboring tumor cells",
+    "ILC": "prominent separation between neighboring tumor cells",
+    "evidence_tier": "core"
+  },
+  {
+    "pair_id": "P19",
+    "feature": "Nuclear size",
+    "IDC": "relatively large tumor cell nuclei",
+    "ILC": "relatively small tumor cell nuclei",
+    "evidence_tier": "secondary"
+  },
+  {
+    "pair_id": "P20",
+    "feature": "Nuclear uniformity",
+    "IDC": "variable nuclear sizes among tumor cells",
+    "ILC": "relatively uniform nuclear sizes among tumor cells",
+    "evidence_tier": "secondary"
+  },
+  {
+    "pair_id": "P21",
+    "feature": "Nuclear pleomorphism",
+    "IDC": "pronounced nuclear pleomorphism",
+    "ILC": "minimal nuclear pleomorphism",
+    "evidence_tier": "secondary"
+  },
+  {
+    "pair_id": "P22",
+    "feature": "Nuclear shape variation",
+    "IDC": "irregular and variable tumor nuclear shapes",
+    "ILC": "relatively monotonous round or oval tumor nuclei",
+    "evidence_tier": "secondary"
+  },
+  {
+    "pair_id": "P23",
+    "feature": "Nucleolar prominence",
+    "IDC": "prominent nucleoli in malignant cells",
+    "ILC": "inconspicuous nucleoli in malignant cells",
+    "evidence_tier": "secondary"
+  },
+  {
+    "pair_id": "P24",
+    "feature": "Cytoplasmic volume",
+    "IDC": "relatively abundant tumor cell cytoplasm",
+    "ILC": "scant tumor cell cytoplasm",
+    "evidence_tier": "secondary"
+  },
+  {
+    "pair_id": "P25",
+    "feature": "Intracytoplasmic vacuoles",
+    "IDC": "tumor cells with few intracytoplasmic vacuoles",
+    "ILC": "tumor cells with conspicuous intracytoplasmic vacuoles",
+    "evidence_tier": "secondary"
+  },
+  {
+    "pair_id": "P26",
+    "feature": "Intracytoplasmic lumina",
+    "IDC": "few intracytoplasmic lumina in tumor cells",
+    "ILC": "intracytoplasmic lumina in tumor cells",
+    "evidence_tier": "secondary"
+  },
+  {
+    "pair_id": "P27",
+    "feature": "Mucoid inclusions",
+    "IDC": "tumor cells lacking conspicuous intracytoplasmic mucoid inclusions",
+    "ILC": "tumor cells containing intracytoplasmic mucoid inclusions",
+    "evidence_tier": "secondary"
+  },
+  {
+    "pair_id": "P28",
+    "feature": "Signet-ring morphology",
+    "IDC": "predominantly non-vacuolated tumor cells with central nuclei",
+    "ILC": "vacuolated signet-ring-like tumor cells with displaced nuclei",
+    "evidence_tier": "secondary"
+  },
+  {
+    "pair_id": "P29",
+    "feature": "Desmoplastic reaction",
+    "IDC": "prominent desmoplastic stroma surrounding invasive tumor groups",
+    "ILC": "little stromal reaction around individually infiltrating tumor cells",
+    "evidence_tier": "secondary"
+  },
+  {
+    "pair_id": "P30",
+    "feature": "Adipose stromal reaction",
+    "IDC": "reactive fibrous stroma around tumor invading fat",
+    "ILC": "tumor infiltration of fat with little stromal reaction",
+    "evidence_tier": "secondary"
+  },
+  {
+    "pair_id": "P31",
+    "feature": "Stromal growth organization",
+    "IDC": "dense cohesive epithelial aggregates separated by stroma",
+    "ILC": "sparse individual epithelial cells distributed within stroma",
+    "evidence_tier": "core"
+  },
+  {
+    "pair_id": "P32",
+    "feature": "Mitotic activity",
+    "IDC": "frequent mitotic figures in invasive tumor cells",
+    "ILC": "infrequent mitotic figures in invasive tumor cells",
+    "evidence_tier": "secondary"
+  }
+]

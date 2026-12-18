@@ -1,0 +1,175 @@
+{
+  "schema_version": 2,
+  "finding": "cardiomegaly",
+  "classes": [
+    "Absent",
+    "Present"
+  ],
+  "sources": {
+    "M_heart": {
+      "title": "Merck Manual: Cardiac imaging tests",
+      "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/cardiac-imaging-tests",
+      "section": "Chest radiography; Left atrial enlargement",
+      "accessed": "2026-11-27"
+    },
+    "RM_heart": {
+      "title": "Heart size and contours",
+      "url": "https://www.radiologymasterclass.co.uk/tutorials/chest/chest_home_anatomy/chest_anatomy_page8",
+      "section": "Assessing the heart; AP magnification",
+      "accessed": "2026-11-27"
+    }
+  },
+  "bank_version": "candidate_v3_five_explicit",
+  "status": "assessment_only_not_for_feedback",
+  "pair_count": 5,
+  "created": "2026-11-27",
+  "pairs": [
+    {
+      "pair_id": "cardiomegaly_v3_01",
+      "finding": "cardiomegaly",
+      "feature_family": "relative_size",
+      "prompts": {
+        "Absent": "A chest X-ray without cardiomegaly, showing a proportionate cardiac silhouette.",
+        "Present": "A chest X-ray with cardiomegaly, showing a disproportionately broad cardiac silhouette."
+      },
+      "source_ids": [
+        "RM_heart"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Qualitative appearance only: AP magnification, rotation, inspiration, and pericardial fluid confound it. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "cardiomegaly_v3_02",
+      "finding": "cardiomegaly",
+      "feature_family": "transverse_width",
+      "prompts": {
+        "Absent": "A chest X-ray without cardiomegaly, showing a cardiac width proportionate to the chest.",
+        "Present": "A chest X-ray with cardiomegaly, showing a cardiac silhouette extending broadly across the chest."
+      },
+      "source_ids": [
+        "RM_heart"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Qualitative appearance only: AP magnification, rotation, inspiration, and pericardial fluid confound it. This is a second size description, not an independent radiographic sign. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "related_feature_family": "relative_size",
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "cardiomegaly_v3_03",
+      "finding": "cardiomegaly",
+      "feature_family": "atrial_double_contour",
+      "prompts": {
+        "Absent": "A chest X-ray without cardiomegaly, showing a single right cardiac contour.",
+        "Present": "A chest X-ray with cardiomegaly, showing a second density behind the right cardiac contour."
+      },
+      "source_ids": [
+        "M_heart"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Left-atrial-associated cue; not a necessary or sufficient sign of overall cardiomegaly. AP applicability needs review. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "cardiomegaly_v3_04",
+      "finding": "cardiomegaly",
+      "feature_family": "atrial_appendage",
+      "prompts": {
+        "Absent": "A chest X-ray without cardiomegaly, showing a smooth upper-left cardiac contour.",
+        "Present": "A chest X-ray with cardiomegaly, showing a focal convexity at the left atrial appendage."
+      },
+      "source_ids": [
+        "M_heart"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Chamber-specific and potentially subtle; contour overlap and projection confound it. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    },
+    {
+      "pair_id": "cardiomegaly_v3_05",
+      "finding": "cardiomegaly",
+      "feature_family": "carina",
+      "prompts": {
+        "Absent": "A chest X-ray without cardiomegaly, showing a compact bronchial bifurcation.",
+        "Present": "A chest X-ray with cardiomegaly, showing splaying of the main bronchi at the carina."
+      },
+      "source_ids": [
+        "M_heart"
+      ],
+      "source_support": "Source supports the visual feature; exact paired prompts and absent-side contrast are authored research hypotheses.",
+      "applicability": {
+        "views": [
+          "AP",
+          "PA"
+        ],
+        "position": "any",
+        "unknown_position_allowed": true,
+        "metadata_only_eligible": true
+      },
+      "limitations": "Indirect left atrial cue; other mediastinal processes can widen the angle. No numeric cutoff used. The feature is neither necessary nor sufficient for the target label; this is a hypothetical class description, not an observation.",
+      "clinical_review_status": "not_reviewed",
+      "model_validator_status": "not_run",
+      "enabled": false,
+      "assessment_allowed": true
+    }
+  ],
+  "supersedes": {
+    "version": "candidate_v2",
+    "sha256": "8f5203170c9af29cc17caa95ab2c0937f20c57578e876cfa7690e9f218948c7d"
+  },
+  "notes": [
+    "Five authored class-explicit contrast pairs; sources support features, not clinical validity of the prompt pairs.",
+    "No test data used for revision. Explicit disease naming may inflate semantic acceptance; assess image discrimination separately.",
+    "All pairs permitted for validation-only assessment, including semantic rejections. Feedback remains disabled.",
+    "Maintain acquisition restrictions. Missing an individual sign does not establish disease absence.",
+    "Cardiac size descriptors overlap; chamber-specific signs are indirect and AP magnification remains a confound. No PA ratio threshold is used."
+  ]
+}
